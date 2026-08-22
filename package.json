@@ -1,0 +1,11 @@
+{
+  "name": "microfrontend-outlet-workspace",
+  "version": "1.0.0",
+  "description": "Workspace com ShellApp, ProjA (Microfrontend) e Reverse Proxy HTTPS",
+  "scripts": {
+    "start": "./init.sh",
+    "init": "./init.sh",
+    "init:install": "./init.sh --install"
+  },
+  "private": true
+}
